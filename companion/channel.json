@@ -1,5 +1,5 @@
 {
  "key": "nus-channel-2026-a",
- "body": "{\"latest\":\"0.1.32\",\"min_supported\":\"0.1.5\",\"release_url\":\"https://github.com/potlakai/nus-desktop/releases/tag/companion-v0.1.32\",\"installer\":{\"url\":\"https://github.com/potlakai/nus-desktop/releases/download/companion-v0.1.32/Nus-Companion-Setup.exe\",\"size\":527774345,\"sha512\":\"bEBHrIa0/H+b8nDf8VPhedsO8agdEKn3IQ2OAqTt9imqLlcdOGk4kDDVxOJBcskPkmCp2EWzXNJM6JNf6KXEVA==\"},\"messages\":[],\"schema\":1,\"issued_at\":\"2026-11-21T18:50:09.529Z\"}",
- "sig": "Wn2OG8pjGYcUelf7b/tuenfQwxD3p6tnkpzQcQ4Cf6SQh0lz7nPtwsi8l8zIN+5HbEfBTbEjnaAFNlOKhsnAAQ=="
+ "body": "{\"latest\":\"0.1.33\",\"min_supported\":\"0.1.5\",\"release_url\":\"https://github.com/potlakai/nus-desktop/releases/tag/companion-v0.1.33\",\"installer\":{\"url\":\"https://github.com/potlakai/nus-desktop/releases/download/companion-v0.1.33/Nus-Companion-Setup.exe\",\"size\":531052591,\"sha512\":\"zZVihlrcqJxXp2SfpnY/6Z0zWH334ADLyGn9xl1SKJpRiupUNsX2ExkkP1jh+0ZEkD621Q5TpzyHRvgN03pgag==\"},\"messages\":[],\"schema\":1,\"issued_at\":\"2026-11-21T19:57:04.922Z\"}",
+ "sig": "bWPUrEabM5xV678bXPLH3huNAztr+WzwTDEiS1ctLm/EHUK1SG0wiqfk5CzG7fsnjl+Y2Fmv6shN5DwVX84TAA=="
 }
