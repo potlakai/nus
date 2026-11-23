@@ -10,7 +10,7 @@
   const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
   const REL = "https://github.com/potlakai/nus-desktop/releases";
   const L = {
-    companion: `${REL}/download/companion-v0.1.35/Nus-Companion-Setup.exe`,
+    companion: `${REL}/download/companion-v0.1.36/Nus-Companion-Setup.exe`,
     mac: `${REL}/download/companion-v0.1.30/Nus-Companion-mac-arm64.dmg`,
   };
 
@@ -70,7 +70,7 @@
             <p class="didit-note" aria-live="polite" hidden></p>
           </div>
         </details>
-        <div class="small">Version 0.1.35${isMac ? ". This is the Windows download." : ""}</div>
+        <div class="small">Version 0.1.36${isMac ? ". This is the Windows download." : ""}</div>
       </div>`;
   }
   /* The Mac card. Since 2026-11-16 the Companion runs on Apple Silicon Macs as a beta: the download
