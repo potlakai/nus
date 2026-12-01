@@ -37,6 +37,15 @@
   .kicker { color:var(--cobalt); margin-bottom:14px }
   h1 { font-family:var(--font-display); font-weight:400; font-size:58px; line-height:1; letter-spacing:-.02em }
   h1 em { color:var(--brass) }
+  /* "New in 0.1.40" pill: under the hero headline and in the Now heading (2026-12-01) */
+  .newpill { display:inline-flex; align-items:center; gap:10px; padding:5px 16px 5px 5px; border-radius:999px; border:1px solid var(--c-brass-45);
+    background:var(--c-brass-8); backdrop-filter:blur(10px); color:var(--cream); font:500 14.5px var(--font-body); text-decoration:none;
+    transition:background .25s, border-color .25s, transform .25s cubic-bezier(.2,.8,.2,1) }
+  .newpill .nb { padding:4px 10px; border-radius:999px; background:var(--brass); color:var(--ink); font:500 10.5px var(--font-mono); letter-spacing:.14em; text-transform:uppercase }
+  .newpill .ar { color:var(--brass); transition:transform .25s cubic-bezier(.2,.8,.2,1) }
+  .newpill:hover { background:var(--c-brass-16); border-color:var(--brass) } .newpill:hover .ar { transform:translateX(4px) }
+  .newpill:focus-visible { outline:2px solid var(--focus); outline-offset:3px }
+  .left .newpill { margin-top:22px }
   .right { position:absolute; right:40px; top:108px; width:380px; display:flex; flex-direction:column; align-items:flex-end; gap:22px; z-index:5 }
   .right p { text-align:right; color:var(--mist); font-size:15.5px; line-height:1.6; text-wrap:balance }
   .right .btns { display:flex; gap:12px }
@@ -110,7 +119,7 @@
   #phoneCard .pc-done { font-size:13px; color:var(--brass); margin-top:8px; min-height:1em }
   .btn:focus-visible, .links a:focus-visible, #phoneCard .pc-b:focus-visible, #phoneCard .pc-x:focus-visible { outline:2px solid var(--focus); outline-offset:3px }
   @media (prefers-reduced-motion: reduce) {
-    .js .fade, .js .orb-node, .orb-dot, .orb-label, .btn { transition:none }
+    .js .fade, .js .orb-node, .orb-dot, .orb-label, .btn, .newpill, .newpill .ar { transition:none }
     .js .fade { opacity:1; transform:none }
     .btn:hover { transform:none }
     html.is-phone #phoneCard { animation:none }
@@ -120,7 +129,7 @@
 <link rel="stylesheet" href="assets/page/ways.css?v=21">
 <link rel="stylesheet" href="assets/page/plans.css?v=6">
 <link rel="stylesheet" href="assets/page/guide.css?v=11">
-<link rel="stylesheet" href="assets/page/nowsec.css?v=5">
+<link rel="stylesheet" href="assets/page/nowsec.css?v=6">
 <link rel="stylesheet" href="assets/page/faqsec.css?v=7">
 <link rel="stylesheet" href="assets/page/endsec.css?v=6">
 <link rel="stylesheet" href="assets/page/motion-options.css?v=4">
@@ -189,6 +198,7 @@
   <div class="left fade" id="left">
     <div class="kicker mono">Personal AI, judged differently</div>
     <h1>Say it. NŪS <em>does it.</em></h1>
+    <a class="newpill" href="new/" data-goatcounter-click="whatsnew-0140-hero"><span class="nb">New</span>0.1.40 gets your morning ready<span class="ar" aria-hidden="true">→</span></a>
   </div>
   <div class="right fade" id="right">
     <p>The free Windows Companion does what you say and answers on screen.</p>
@@ -266,7 +276,7 @@
 <script src="assets/page/ways.js?v=23"></script>
 <script src="assets/page/plans.js?v=21"></script>
 <script src="assets/page/guide.js?v=14"></script>
-<script src="assets/page/nowsec.js?v=12"></script>
+<script src="assets/page/nowsec.js?v=13"></script>
 <script src="assets/page/faqsec.js?v=11"></script>
 <script src="assets/page/endsec.js?v=18"></script>
 <script>

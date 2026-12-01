@@ -4,25 +4,25 @@
    Usage: NusNow.mount(el)  (el is an empty .nowsec element) */
 (function () {
   const reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // one short line each (trimmed 2026-12-01): the lesson, Ways in and the What's new page carry the detail
   const NOW = [
-    { t: "Say it, it acts", d: "Voice actions with Jev. It picks each action in about a quarter second.", tag: "companion" },
-    { t: "Hands", d: "It clicks and types for you, off until you turn it on. It asks before it sends.", tag: "companion" },
-    { t: "Shows you how", d: "Ask how to do something. The Knot flies to the button and lassos it.", tag: "companion" },
-    { t: "Point at anything", d: "Ctrl+Shift+T. The thread runs to the spot and the answer lands there.", tag: "companion" },
-    { t: "Knows your stuff", d: "Add notes and docs. It answers from them when they help.", tag: "companion" },
-    { t: "Gets your morning ready", d: "Tell it once how your day starts. It opens it all when you sit down, and you can teach it other routines.", tag: "companion" },
-    { t: "Draws on your screen", d: "Ask about what you see. It underlines and rings what it means, and marks mistakes in red.", tag: "companion" },
-    { t: "Your list, picked up", d: "Add to your list by voice, see it each morning, and ask “where did I leave off”.", tag: "companion" },
-    { t: "Projects, in beta", d: "Say “keep this as a project”, then “continue” it another day. Turn on Task list in Settings.", tag: "companion" },
-    { t: "Yours, on your computer", d: "Your notes and files stay on your computer. Answers come through publik with no key, or on your own key if you prefer.", tag: "companion" },
+    { t: "Say it, it acts", d: "Voice actions, picked in a quarter second." },
+    { t: "Hands", d: "Clicks and types for you. Off until you turn it on." },
+    { t: "Shows you how", d: "The Knot lassos the button you need." },
+    { t: "Point at anything", d: "Ctrl+Shift+T, and the answer lands on the spot." },
+    { t: "Knows your stuff", d: "Answers from your notes and docs." },
+    { t: "Gets your morning ready", d: "Opens your day when you sit down." },
+    { t: "Draws on your screen", d: "Rings what it means. Marks mistakes in red." },
+    { t: "Your list, picked up", d: "Add by voice. Ask where you left off." },
+    { t: "Projects, in beta", d: "Keep a task, continue it another day." },
+    { t: "Yours, on your computer", d: "Your files stay local. No AI key needed." },
   ];
   const HEAD = [
-    { t: "Guidance that fades", d: "Help that steps back as you get better, like “Later” above." },
-    { t: "Noticing patterns", d: "It notices how you work and suggests the next move." },
-    { t: "One companion, everywhere", d: "The same Knot across school, work and life." },
+    { t: "Guidance that fades", d: "Help that steps back as you learn." },
+    { t: "Noticing patterns", d: "Suggests your next move." },
+    { t: "One companion, everywhere", d: "School, work and life." },
     { t: "Next up", d: "The Companion on Mac, and a signed installer." },
   ];
-  const TAG = { companion: "Companion", students: "Students", both: "Both apps" };
   const sphere = (() => { const N = 520, g = Math.PI * (3 - Math.sqrt(5)), P = []; for (let i = 0; i < N; i++) { const y = 1 - (i / (N - 1)) * 2, r = Math.sqrt(1 - y * y), t = g * i; P.push([Math.cos(t) * r, y, Math.sin(t) * r]); } return P; })();
   const bez = (a, b, c, d, t) => { const u = 1 - t; return u * u * u * a + 3 * u * u * t * b + 3 * u * t * t * c + t * t * t * d; };
   function drawOrb(ctx, ox, oy, R, angle) {
@@ -34,10 +34,10 @@
   }
   function mount(host) {
     host.innerHTML = `<div class="sec">
-      <div class="head reveal"><div class="mono">Now and next</div><h2 class="serif">What it does <em>today.</em></h2><p>Everything on the left ships now. The right is where it’s heading, and it says so. <a href="new/" style="text-decoration:underline;text-underline-offset:3px">See what’s new in 0.1.40.</a></p></div>
+      <div class="head reveal"><div class="mono">Now and next</div><h2 class="serif">What it does <em>today.</em></h2><p>The left ships today. The right is where it’s heading.<a class="newpill" href="new/" data-goatcounter-click="whatsnew-0140-now"><span class="nb">New</span>See what’s new in 0.1.40<span class="ar" aria-hidden="true">→</span></a></p></div>
       <div class="ledger reveal">
         <div class="col l"><div class="colhead ch-now"><b>Now</b><span class="dot"></span></div>
-          ${NOW.map((x) => `<div class="item" tabindex="0"><i class="pin"></i><b>${x.t}<span class="tag ${x.tag}">${TAG[x.tag]}</span></b><span class="d">${x.d}</span></div>`).join("")}</div>
+          ${NOW.map((x) => `<div class="item" tabindex="0"><i class="pin"></i><b>${x.t}</b><span class="d">${x.d}</span></div>`).join("")}</div>
         <div class="mid"><span class="todaylbl mono">Today</span></div>
         <div class="col r"><div class="colhead ch-next"><b>Where it’s heading</b></div>
           ${HEAD.map((x) => `<div class="item" tabindex="0"><i class="pin"></i><b>${x.t}</b><span class="d">${x.d}</span></div>`).join("")}</div>
