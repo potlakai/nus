@@ -37,6 +37,7 @@
         <li><span><b>Shows you how.</b> <span class="d">The Knot flies to the button and lassos it.</span></span></li>
         <li><span><b>Point and ask.</b> <span class="d">Ctrl+Shift+T on anything, and the answer lands there.</span></span></li>
         <li><span><b>Knows your stuff.</b> <span class="d">Add folders of notes, docs and your calendar.</span></span></li>
+        <li><span><b>Gets your morning ready.</b> <span class="d">New. Tell it once, and it opens your day when you sit down.</span></span></li>
               </ul>
       <div class="bottom">
         <div class="chips"><span class="chip hi">Free</span><span class="chip">Windows 10 and 11</span><span class="chip">No AI key needed</span></div>

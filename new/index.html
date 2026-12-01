@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%230b0d16%27%2F%3E%3Cpath%20d%3D%27M32.0%2027.2L36.0%2027.4L39.8%2028.1L43.5%2029.3L46.9%2030.9L49.9%2032.8L52.4%2035.1L54.4%2037.5L55.9%2040.1L56.7%2042.8L57.0%2045.4L56.7%2047.8L55.7%2050.0L54.3%2051.9L52.3%2053.4L50.0%2054.5L47.3%2055.1L44.3%2055.1L41.1%2054.6L37.9%2053.5L34.7%2051.9L31.7%2049.8L28.8%2047.2L26.3%2044.2L24.1%2040.9L22.3%2037.3L21.0%2033.6L20.2%2029.8L19.9%2026.1L20.1%2022.6L20.7%2019.3L21.9%2016.3L23.4%2013.7L25.2%2011.7L27.3%2010.1L29.6%209.2L32.0%208.9L34.4%209.2L36.7%2010.1L38.8%2011.7L40.6%2013.7L42.1%2016.3L43.3%2019.3L43.9%2022.6L44.1%2026.1L43.8%2029.8L43.0%2033.6L41.7%2037.3L39.9%2040.9L37.7%2044.2L35.2%2047.2L32.3%2049.8L29.3%2051.9L26.1%2053.5L22.9%2054.6L19.7%2055.1L16.7%2055.1L14.0%2054.5L11.7%2053.4L9.7%2051.9L8.3%2050.0L7.3%2047.8L7.0%2045.4L7.3%2042.8L8.1%2040.1L9.6%2037.5L11.6%2035.1L14.1%2032.8L17.1%2030.9L20.5%2029.3L24.2%2028.1L28.0%2027.4L32.0%2027.2Z%27%20fill%3D%27none%27%20stroke%3D%27%23c9cedc%27%20stroke-width%3D%274%27%20stroke-linejoin%3D%27round%27%20transform%3D%27translate(32%2032)%20scale(.78)%20translate(-32%20-32)%27%2F%3E%3C%2Fsvg%3E">
+<title>What’s new in Nūs Companion 0.1.40</title>
+<meta name="description" content="Nūs Companion 0.1.40: tell it how your day starts, once. It gets your morning ready, keeps your list, picks up where you left off, and draws on your screen when it explains.">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../site.css">
+<style>
+  body{line-height:1.7}
+  nav.solid{position:static}
+  nav a.back{color:var(--muted);font-size:14px;text-decoration:none}
+  main{max-width:760px;margin:0 auto;padding:clamp(48px,8vh,88px) 24px 80px}
+  h1{font-size:clamp(34px,6vw,54px);letter-spacing:-.02em;line-height:1.08;margin-bottom:12px}
+  .lede{color:#3a3f52;font-size:17px;max-width:620px}
+  .eff{color:var(--muted);font-size:13px;margin:14px 0 30px}
+  .card{background:rgba(255,255,255,.5);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;margin-top:16px}
+  .card h2{font-size:22px;margin:0 0 6px;letter-spacing:-.01em}
+  .card p{color:#3a3f52;font-size:15px}
+  .card p+p{margin-top:10px}
+  .say{display:inline-block;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--blue-deep);background:var(--blue-soft);border-radius:6px;padding:1px 8px;font-size:13px;margin:2px 2px 2px 0}
+  .tagline{display:inline-block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+  .start{margin-top:34px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+  .start small{color:var(--muted);font-size:13px;flex-basis:100%}
+  .fine{color:var(--muted);font-size:13px;margin-top:28px}
+  .fine a{text-decoration:underline;text-underline-offset:3px}
+  strong{color:var(--text)}
+</style>
+</head>
+<body class="theme-paper">
+
+<nav class="solid">
+  <a class="logo" href="../index.html">N<span class="mac">U</span>S</a>
+  <a class="back" href="../index.html">← Back to Nūs</a>
+</nav>
+
+<main>
+  <p class="kicker">What’s new · Companion 0.1.40 for Windows</p>
+  <h1>Tell it how your day starts, <em>once.</em></h1>
+  <p class="lede">This update gets your morning ready, keeps your list, and picks up where you left off. It also draws on your screen when it explains something. Here is what each part does and the words to try.</p>
+  <p class="eff">Released December 1, 2026. Already have Nūs? The Knot offers the update by itself.</p>
+
+  <div class="card">
+    <span class="tagline">New</span>
+    <h2>Your morning, ready when you sit down</h2>
+    <p>Say <span class="say">set up my morning</span> and describe it in your own words, for example “open my email and calendar, then show my list”.</p>
+    <p>Nūs shows it back as numbered steps <strong>before anything runs</strong>. Change any step, try it once, then choose when it runs: every morning, ask me first, or only when I ask.</p>
+    <p>The first time you sit down each day, the Knot says hello and starts it. Once a day, never twice. You get five seconds to say <span class="say">not today</span>. Settings can make the greeting silent, later, or off.</p>
+  </div>
+
+  <div class="card">
+    <span class="tagline">New</span>
+    <h2>Your list</h2>
+    <p><span class="say">add send the report by Friday to my list</span> <span class="say">move the report to Thursday</span> <span class="say">mark the report done</span> <span class="say">show my list</span></p>
+    <p>You can also paste a to-do list on the dashboard and pick the lines to keep. Your morning can show the list, or write it into a fresh Notepad document.</p>
+  </div>
+
+  <div class="card">
+    <span class="tagline">New</span>
+    <h2>It picks up where you left off</h2>
+    <p>Ask <span class="say">where did I leave off</span>. Nūs keeps a short diary of what you asked it, on your computer, so it can answer. You can read it, delete any line, or switch it off on the dashboard.</p>
+  </div>
+
+  <div class="card">
+    <span class="tagline">New</span>
+    <h2>Routines and watches</h2>
+    <p>Open a few things by voice, then say <span class="say">remember how I did that as my study setup</span>. Say <span class="say">run my study setup</span> any time.</p>
+    <p>Say <span class="say">watch this page for grades posted</span>. When that page is open, Nūs tells you when the words show up. A watch only reads a page you already have open. It never signs in anywhere.</p>
+  </div>
+
+  <div class="card">
+    <span class="tagline">Since 0.1.39</span>
+    <h2>The Knot draws on your screen</h2>
+    <p>Ask about something you are looking at, like <span class="say">explain this error</span>. It underlines and rings what it is talking about while it says it.</p>
+    <p>Say <span class="say">where is the export button</span> and it rings it in a second or two. Say <span class="say">check my work</span> over homework, an essay or code, and it marks each mistake in red with the fix beside it. In 0.1.40 the red pen also reads short maths lines it used to skip.</p>
+  </div>
+
+  <div class="card">
+    <span class="tagline">Also in 0.1.40</span>
+    <h2>Smaller things</h2>
+    <p>Quicker after a restart. Say <span class="say">play the ... video</span> or <span class="say">click Save</span> and the Knot rings it on your screen at once. Walkthroughs ring each step as well as pointing at it.</p>
+  </div>
+
+  <div class="card">
+    <span class="tagline">Good to know</span>
+    <h2>What stays on your computer</h2>
+    <p>Your diary, your list, your routines and what your watches find are kept on your computer only. They are never sent to us. When Nūs types for you, the words it typed are not kept in the diary.</p>
+    <p>A routine starts by itself only if you chose “Every morning”. Started by itself it only opens apps and sites, writes the line you approved into a new Notepad document, and shows your list.</p>
+  </div>
+
+  <div class="start">
+    <a class="btn solid" href="https://github.com/potlakai/nus-desktop/releases/download/companion-v0.1.40/Nus-Companion-Setup.exe" data-dl="companion" data-goatcounter-click="download-windows-companion-whatsnew">Download 0.1.40 for Windows</a>
+    <a class="btn ghost" href="../index.html#setup">How to install</a>
+    <small>Free. Windows 10 and 11. The installer is not code-signed yet: if Windows says it protected your PC, click More info, then Run anyway.</small>
+  </div>
+
+  <p class="fine">Mac stays on the 0.1.30 beta for now. More detail: <a href="../privacy.html">privacy</a> · <a href="https://github.com/potlakai/nus-desktop/releases/tag/companion-v0.1.40">release notes</a>.</p>
+</main>
+
+<footer>
+  Nūs · <a href="../index.html">Home</a> · <a href="../pro.html">Account</a> · <a href="https://github.com/potlakai/nus-desktop">Desktop app on GitHub</a>
+</footer>
+
+<script data-goatcounter="https://nus.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+
+</body>
+</html>
