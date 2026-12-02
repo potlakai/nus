@@ -29,6 +29,8 @@
   .card { margin-top:36px; padding:28px; border-radius:22px; border:1px solid var(--line); background:linear-gradient(180deg,var(--c-14192e-72),var(--c-090c18-72)) }
   nav a:focus-visible, .back:focus-visible { outline:2px solid var(--focus); outline-offset:3px }
   .back { display:inline-block; margin-top:34px; color:var(--mist); font-size:14.5px; text-decoration:none; border-bottom:1px solid var(--line2) } .back:hover { color:var(--cream) }
+  .why-list { display:flex; flex-wrap:wrap; gap:10px; margin-top:14px } .why-list .nfb-kind { text-align:left }
+  #why-card + .card { margin-top:18px }
   @media (max-width:640px) { nav { padding:0 20px } main { padding-top:6vh } .card { padding:20px } }
 </style>
 </head>
@@ -38,6 +40,20 @@
   <div class="kicker mono">Built with you</div>
   <h1>What should NŪS do <em>next?</em></h1>
   <p class="lede" id="fb-lede">Leave the friction you want NŪS to remove, or say what broke. It goes straight to Pranav, and he reads every note.</p>
+  <div class="card nfb" id="why-card" hidden>
+    <p class="nfb-label" id="why-label">Pick the closest one. Then, if you like, one line below.</p>
+    <div class="nfb-kinds why-list" role="group" aria-labelledby="why-label">
+      <button type="button" class="nfb-kind" data-why="not_free">It asked me to pay, or for an API key</button>
+      <button type="button" class="nfb-kind" data-why="did_not_do">I wanted it to do things, and it showed me how</button>
+      <button type="button" class="nfb-kind" data-why="misheard">It misheard me or got things wrong</button>
+      <button type="button" class="nfb-kind" data-why="slow">It was too slow</button>
+      <button type="button" class="nfb-kind" data-why="confusing">I could not work out how to use it</button>
+      <button type="button" class="nfb-kind" data-why="missing">It is missing something I need</button>
+      <button type="button" class="nfb-kind" data-why="not_unhappy">Nothing wrong: new PC, just trying it, or I need the space</button>
+      <button type="button" class="nfb-kind" data-why="other">Something else</button>
+    </div>
+    <p class="nfb-status" id="why-status" role="status" aria-live="polite"></p>
+  </div>
   <div class="card" data-nus-feedback-form="page"><noscript><p class="lede">This form needs JavaScript. You can email Pranav at <a href="mailto:pranavfromthegrowth@gmail.com" style="color:inherit">pranavfromthegrowth@gmail.com</a> instead.</p></noscript></div>
   <a class="back" href="index.html#faq">Back to the questions</a>
 </main>
@@ -45,8 +61,46 @@
   // the apps link here with ?why=uninstall: ask the one question that matters
   if (new URLSearchParams(location.search).get("why") === "uninstall") {
     document.querySelector("h1").innerHTML = "Sorry to see you <em>go.</em>";
-    document.getElementById("fb-lede").textContent = "What made you uninstall? One honest line helps Pranav fix it for the next person.";
+    document.getElementById("fb-lede").textContent = "What made you uninstall? One tap, and one honest line if you like, helps Pranav fix it for the next person.";
+    document.getElementById("why-card").hidden = false;
   }
+</script>
+<script>
+  // The uninstall question's fixed choices. Nūs 0.1.42 and later opens this page with its random
+  // install id after # (only when its anonymous stats are on). Then the one choice goes to the same
+  // anonymous stats as one uninstall_why row, so it joins that install; the line typed below goes
+  // to Pranav's notes as before, with no id, so notes and installs stay apart. With no id (stats
+  // off, an older version), the choice goes to his notes as a short line instead.
+  (function () {
+    if (new URLSearchParams(location.search).get("why") !== "uninstall") return;
+    var TRACK = "https://xnpkplcjurzwanotmwwt.supabase.co/functions/v1/track";
+    var WHYS = { not_free: 1, did_not_do: 1, misheard: 1, slow: 1, confusing: 1, missing: 1, not_unhappy: 1, other: 1 };
+    var h = new URLSearchParams(location.hash.slice(1));
+    var id = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(h.get("i") || "") ? h.get("i").toLowerCase() : null;
+    var version = /^[0-9][0-9A-Za-z.\-]{0,39}$/.test(h.get("v") || "") ? h.get("v") : "";
+    var dev = h.get("d") === "1";
+    // The id is not kept in the address bar, so it is never bookmarked or shared.
+    if (location.hash) try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
+    var buttons = [].slice.call(document.querySelectorAll("[data-why]")), status = document.getElementById("why-status"), sent = false;
+    function done(text) { status.textContent = text; }
+    buttons.forEach(function (b) {
+      b.addEventListener("click", function () {
+        var why = b.getAttribute("data-why");
+        if (sent || !WHYS[why]) return;
+        sent = true;
+        buttons.forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); x.disabled = x !== b; });
+        if (id && window.fetch) {
+          var props = { why: why }; if (dev) props.dev = true;
+          fetch(TRACK, { method: "POST", headers: { "content-type": "application/json" },
+            body: JSON.stringify({ install_id: id, product: "companion", name: "uninstall_why", app_version: version, platform: "win32", props: props }) })
+            .then(function () {}, function () {});
+        } else if (window.NusFeedback) {
+          window.NusFeedback.send({ source: "site", kind: "other", message: "Uninstall reason: " + b.textContent, website: "", diagnostics: { page: location.pathname.slice(0, 120), ref: "uninstall" } }).then(function () {}, function () {});
+        }
+        done("Thank you. If you have a line to add, it goes straight to Pranav below.");
+      });
+    });
+  })();
 </script>
 <script src="assets/feedback.js?v=3"></script>
 <script src="assets/attrib.js"></script>
