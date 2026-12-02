@@ -11,7 +11,7 @@
   const REL = "https://github.com/potlakai/nus-desktop/releases";
   const L = {
     companion: `${REL}/download/companion-v0.1.41/Nus-Companion-Setup.exe`,
-    mac: `${REL}/download/companion-v0.1.30/Nus-Companion-mac-arm64.dmg`,
+    mac: `${REL}/download/companion-v0.1.41/Nus-Companion-mac-arm64.dmg`,
   };
 
   // "It did not install", then one question: what did you see. Each answer shows its fix right away.
@@ -84,6 +84,7 @@
         <li><span><b>Or type it.</b> <span class="d">Click the Knot and ask in a line.</span></span></li>
         <li><span><b>Shows you how.</b> <span class="d">The Knot flies to the button and lassos it.</span></span></li>
         <li><span><b>Point and ask.</b> <span class="d">Control+Shift+T on anything, and the answer lands there.</span></span></li>
+        <li><span><b>In the notch.</b> <span class="d">On a MacBook with a notch, island mode puts the Knot in the notch. Hover it for your list and a box to ask.</span></span></li>
         <li><span><b>Not on Mac yet.</b> <span class="d">Hands, and updates inside the app. For a new version, download it again.</span></span></li>
       </ul>
       <div class="bottom">
@@ -105,7 +106,7 @@
               <li>Open the downloaded file and drag <b>Nus Companion</b> into <b>Applications</b>.</li>
               <li>Open it from Applications. macOS says it could not verify the app. Click <b>Done</b>.</li>
               <li>Open <b>System Settings</b>, then <b>Privacy &amp; Security</b>, and scroll down. Next to Nus Companion, click <b>Open Anyway</b>, then <b>Open Anyway</b> again, and enter your password or use Touch ID.</li>
-              <li>The first time you talk, allow the microphone. The first time it reads your screen, turn Nus Companion on under <b>Screen &amp; System Audio Recording</b>, then open it again.</li>
+              <li>Right after the hello, Nūs asks for two switches. Allow the microphone. For the screen, turn Nus Companion on in <b>System Settings</b>, then choose <b>Quit &amp; Reopen</b> when macOS offers it. Nūs comes back and carries on.</li>
             </ol>
             <p class="didit-h">Comfortable with Terminal?</p>
             <p>This one line does the three clicks. It removes the downloaded-from-the-internet mark from Nus Companion only, then opens it.</p>
@@ -113,7 +114,7 @@
             <p>You do this once per version. Intel Macs are not supported yet.</p>
           </div>
         </details>
-        <div class="small">Version 0.1.30 beta. About 580 MB.</div>
+        <div class="small">Version 0.1.41 beta. About 580 MB.</div>
       </div>`;
   }
   const SCENES = [["Say it", "Ctrl+Alt", 5.6], ["Hands", "Asks first", 6.4], ["Point", "Ctrl+Shift+T", 5.4], ["Folders", "Your notes", 6.2], ["Island", "Bar up top", 10.4]];
