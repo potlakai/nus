@@ -69,8 +69,9 @@
   // The uninstall question's fixed choices. Nūs 0.1.42 and later opens this page with its random
   // install id after # (only when its anonymous stats are on). Then the one choice goes to the same
   // anonymous stats as one uninstall_why row, so it joins that install; the line typed below goes
-  // to Pranav's notes as before, with no id, so notes and installs stay apart. With no id (stats
-  // off, an older version), the choice goes to his notes as a short line instead.
+  // to Pranav's notes as before, without the id (Nūs does not join the two; arriving close in
+  // time, they could be matched by hand). With no id (stats off, an older version), or when the
+  // stats row is not taken, the choice goes to his notes as a short line instead.
   (function () {
     if (new URLSearchParams(location.search).get("why") !== "uninstall") return;
     var TRACK = "https://xnpkplcjurzwanotmwwt.supabase.co/functions/v1/track";
@@ -89,14 +90,17 @@
         if (sent || !WHYS[why]) return;
         sent = true;
         buttons.forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); x.disabled = x !== b; });
+        // As a note with no id: when there is no id, or the stats row was not taken.
+        var asNote = function () {
+          if (window.NusFeedback) window.NusFeedback.send({ source: "site", kind: "other", message: "Uninstall reason: " + b.textContent, website: "", diagnostics: { page: location.pathname.slice(0, 120), ref: "uninstall" } }).then(function () {}, function () {});
+        };
         if (id && window.fetch) {
           var props = { why: why }; if (dev) props.dev = true;
-          fetch(TRACK, { method: "POST", headers: { "content-type": "application/json" },
+          // text/plain keeps it a simple request (no preflight), so keepalive lets it finish if the tab closes.
+          fetch(TRACK, { method: "POST", headers: { "content-type": "text/plain" }, keepalive: true,
             body: JSON.stringify({ install_id: id, product: "companion", name: "uninstall_why", app_version: version, platform: "win32", props: props }) })
-            .then(function () {}, function () {});
-        } else if (window.NusFeedback) {
-          window.NusFeedback.send({ source: "site", kind: "other", message: "Uninstall reason: " + b.textContent, website: "", diagnostics: { page: location.pathname.slice(0, 120), ref: "uninstall" } }).then(function () {}, function () {});
-        }
+            .then(function (r) { if (!r || !r.ok) asNote(); }, asNote);
+        } else asNote();
         done("Thank you. If you have a line to add, it goes straight to Pranav below.");
       });
     });
