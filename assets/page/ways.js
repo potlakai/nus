@@ -85,7 +85,8 @@
         <li><span><b>Shows you how.</b> <span class="d">The Knot flies to the button and lassos it.</span></span></li>
         <li><span><b>Point and ask.</b> <span class="d">Control+Shift+T on anything, and the answer lands there.</span></span></li>
         <li><span><b>In the notch.</b> <span class="d">On a MacBook with a notch, island mode puts the Knot in the notch. Hover it for your list and a box to ask.</span></span></li>
-        <li><span><b>Not on Mac yet.</b> <span class="d">Hands, and updates inside the app. For a new version, download it again.</span></span></li>
+        <li><span><b>Types and presses keys.</b> <span class="d">Say "type hello", "open Chrome" or "close the tab", and it does it. The first time, macOS asks for one more switch: Accessibility.</span></span></li>
+        <li><span><b>Not on Mac yet.</b> <span class="d">Dictation, and updates inside the app. For a new version, download it again.</span></span></li>
       </ul>
       <div class="bottom">
         <div class="chips"><span class="chip hi">${APPLE}Mac</span><span class="chip">Beta</span><span class="chip">Apple Silicon</span></div>
@@ -107,6 +108,7 @@
               <li>Open it from Applications. macOS says it could not verify the app. Click <b>Done</b>.</li>
               <li>Open <b>System Settings</b>, then <b>Privacy &amp; Security</b>, and scroll down. Next to Nus Companion, click <b>Open Anyway</b>, then <b>Open Anyway</b> again, and enter your password or use Touch ID.</li>
               <li>Right after the hello, Nūs asks for two switches. Allow the microphone. For the screen, turn Nus Companion on in <b>System Settings</b>, then choose <b>Quit &amp; Reopen</b> when macOS offers it. Nūs comes back and carries on.</li>
+              <li>The first time you ask Nūs to type or press a key, it asks for one more switch. Click <b>Open System Settings</b> and turn Nus Companion on under <b>Accessibility</b>, then ask again.</li>
             </ol>
             <p class="didit-h">Comfortable with Terminal?</p>
             <p>This one line does the three clicks. It removes the downloaded-from-the-internet mark from Nus Companion only, then opens it.</p>
