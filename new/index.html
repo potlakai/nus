@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%230b0d16%27%2F%3E%3Cpath%20d%3D%27M32.0%2027.2L36.0%2027.4L39.8%2028.1L43.5%2029.3L46.9%2030.9L49.9%2032.8L52.4%2035.1L54.4%2037.5L55.9%2040.1L56.7%2042.8L57.0%2045.4L56.7%2047.8L55.7%2050.0L54.3%2051.9L52.3%2053.4L50.0%2054.5L47.3%2055.1L44.3%2055.1L41.1%2054.6L37.9%2053.5L34.7%2051.9L31.7%2049.8L28.8%2047.2L26.3%2044.2L24.1%2040.9L22.3%2037.3L21.0%2033.6L20.2%2029.8L19.9%2026.1L20.1%2022.6L20.7%2019.3L21.9%2016.3L23.4%2013.7L25.2%2011.7L27.3%2010.1L29.6%209.2L32.0%208.9L34.4%209.2L36.7%2010.1L38.8%2011.7L40.6%2013.7L42.1%2016.3L43.3%2019.3L43.9%2022.6L44.1%2026.1L43.8%2029.8L43.0%2033.6L41.7%2037.3L39.9%2040.9L37.7%2044.2L35.2%2047.2L32.3%2049.8L29.3%2051.9L26.1%2053.5L22.9%2054.6L19.7%2055.1L16.7%2055.1L14.0%2054.5L11.7%2053.4L9.7%2051.9L8.3%2050.0L7.3%2047.8L7.0%2045.4L7.3%2042.8L8.1%2040.1L9.6%2037.5L11.6%2035.1L14.1%2032.8L17.1%2030.9L20.5%2029.3L24.2%2028.1L28.0%2027.4L32.0%2027.2Z%27%20fill%3D%27none%27%20stroke%3D%27%23c9cedc%27%20stroke-width%3D%274%27%20stroke-linejoin%3D%27round%27%20transform%3D%27translate(32%2032)%20scale(.78)%20translate(-32%20-32)%27%2F%3E%3C%2Fsvg%3E">
 <title>What’s new in Nūs Companion</title>
-<meta name="description" content="Nūs Companion 0.1.41: tell it how your day starts, once. It gets your morning ready, keeps your list, picks up where you left off, and draws on your screen when it explains.">
+<meta name="description" content="Nūs Companion 0.1.42: it opens your folders and locks your PC when you say so, and it can ask when a folder’s name is a letter off. Tell it how your day starts, once. It gets your morning ready, keeps your list, picks up where you left off, and draws on your screen when it explains.">
 <meta name="robots" content="index,follow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -40,13 +40,27 @@
 </nav>
 
 <main>
-  <p class="kicker">What’s new · Companion 0.1.41 for Windows</p>
+  <p class="kicker">What’s new · Companion 0.1.42 for Windows</p>
   <h1>Tell it how your day starts, <em>once.</em></h1>
-  <p class="lede">This update gets your morning ready, keeps your list, and picks up where you left off. It also draws on your screen when it explains something. Here is what each part does and the words to try.</p>
-  <p class="eff">Released December 1, 2026. Already have Nūs? The Knot offers the update by itself.</p>
+  <p class="lede">Nūs gets your morning ready, keeps your list, and picks up where you left off. It also draws on your screen when it explains something. New in 0.1.42: it opens your folders and locks your PC when you say so, and it can ask when a folder’s name is a letter off. Here is what each part does and the words to try.</p>
+  <p class="eff">Released December 3, 2026. Already have Nūs? The Knot offers the update by itself.</p>
 
   <div class="card">
-    <span class="tagline">New</span>
+    <span class="tagline">New in 0.1.42</span>
+    <h2>Quick commands open folders and lock your PC</h2>
+    <p>Say <span class="say">open my downloads folder</span> or <span class="say">lock the PC</span>, and it happens right away. Folders: Downloads, Documents, Desktop, Pictures, Music and Videos.</p>
+    <p>A folder’s name off by a letter? Nūs can ask <strong>Did you mean</strong>, and then nothing runs until you pick.</p>
+  </div>
+
+  <div class="card">
+    <span class="tagline">New in 0.1.42</span>
+    <h2>It asks, and it answers</h2>
+    <p>When Nūs hears nothing, or one short word it does not know, it can ask you to say it again. Ask <span class="say">is Hands on</span> and it tells you what is really set on your computer. Asking that does not turn it on.</p>
+    <p>Hands, which clicks and types for you, stays <strong>off until you turn it on</strong>. It shows a card and waits before it puts an email, a long number or most things it remembers about you, that you did not say, into a web address, a search, or a box it sends with Enter in your browser.</p>
+  </div>
+
+  <div class="card">
+    <span class="tagline">Since 0.1.40</span>
     <h2>Your morning, ready when you sit down</h2>
     <p>Say <span class="say">set up my morning</span> and describe it in your own words, for example “open my email and calendar, then show my list”.</p>
     <p>Nūs shows it back as numbered steps <strong>before anything runs</strong>. Change any step, try it once, then choose when it runs: every morning, ask me first, or only when I ask.</p>
@@ -54,20 +68,20 @@
   </div>
 
   <div class="card">
-    <span class="tagline">New</span>
+    <span class="tagline">Since 0.1.40</span>
     <h2>Your list</h2>
     <p><span class="say">add send the report by Friday to my list</span> <span class="say">move the report to Thursday</span> <span class="say">mark the report done</span> <span class="say">show my list</span></p>
     <p>You can also paste a to-do list on the dashboard and pick the lines to keep. Your morning can show the list, or write it into a fresh Notepad document.</p>
   </div>
 
   <div class="card">
-    <span class="tagline">New</span>
+    <span class="tagline">Since 0.1.40</span>
     <h2>It picks up where you left off</h2>
     <p>Ask <span class="say">where did I leave off</span>. Nūs keeps a short diary of what you asked it, on your computer, so it can answer. You can read it, delete any line, or switch it off on the dashboard.</p>
   </div>
 
   <div class="card">
-    <span class="tagline">New</span>
+    <span class="tagline">Since 0.1.40</span>
     <h2>Routines and watches</h2>
     <p>Open a few things by voice, then say <span class="say">remember how I did that as my study setup</span>. Say <span class="say">run my study setup</span> any time.</p>
     <p>Say <span class="say">watch this page for grades posted</span>. When that page is open, Nūs tells you when the words show up. A watch only reads a page you already have open. It never signs in anywhere.</p>
@@ -81,9 +95,9 @@
   </div>
 
   <div class="card">
-    <span class="tagline">Also new</span>
+    <span class="tagline">Also since 0.1.40</span>
     <h2>Smaller things</h2>
-    <p>When you take an update, the Knot now shows one card that says what the update gives you. Quicker after a restart. Say <span class="say">play the ... video</span> or <span class="say">click Save</span> and the Knot rings it on your screen at once. Walkthroughs ring each step as well as pointing at it.</p>
+    <p>Quicker after a restart. Since 0.1.41, when you take an update, the Knot can show one card that says what the update gives you. Say <span class="say">play the ... video</span> or <span class="say">click Save</span> and the Knot rings it on your screen at once. Walkthroughs ring each step as well as pointing at it.</p>
   </div>
 
   <div class="card">
@@ -94,12 +108,12 @@
   </div>
 
   <div class="start">
-    <a class="btn solid" href="https://github.com/potlakai/nus-desktop/releases/download/companion-v0.1.41/Nus-Companion-Setup.exe" data-dl="companion" data-goatcounter-click="download-windows-companion-whatsnew">Download 0.1.41 for Windows</a>
+    <a class="btn solid" href="https://github.com/potlakai/nus-desktop/releases/download/companion-v0.1.42/Nus-Companion-Setup.exe" data-dl="companion" data-goatcounter-click="download-windows-companion-whatsnew">Download 0.1.42 for Windows</a>
     <a class="btn ghost" href="../index.html#setup">How to install</a>
     <small>Free. Windows 10 and 11. The installer is not code-signed yet: if Windows says it protected your PC, click More info, then Run anyway.</small>
   </div>
 
-  <p class="fine">The Mac beta moves to 0.1.41 too. New on a Mac: on a MacBook with a notch, island mode puts the Knot in the notch, and the first start asks for the screen and the microphone in one step. Since 2 December the Mac beta also types and presses keys for you: say "type hello", "open Chrome" or "close the tab". Download it again to get that. More detail: <a href="../privacy.html">privacy</a> · <a href="https://github.com/potlakai/nus-desktop/releases/tag/companion-v0.1.41">release notes</a>.</p>
+  <p class="fine">The Mac beta stays on 0.1.41. New on a Mac: on a MacBook with a notch, island mode puts the Knot in the notch, and the first start asks for the screen and the microphone in one step. Since 2 December the Mac beta also types and presses keys for you: say "type hello", "open Chrome" or "close the tab". Download it again to get that. More detail: <a href="../privacy.html">privacy</a> · <a href="https://github.com/potlakai/nus-desktop/releases/tag/companion-v0.1.42">release notes</a>.</p>
 </main>
 
 <footer>
