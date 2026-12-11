@@ -11,7 +11,7 @@
   const REL = "https://github.com/potlakai/nus-desktop/releases";
   const L = {
     companion: `${REL}/download/companion-v0.1.43/Nus-Companion-Setup.exe`,
-    mac: `${REL}/download/companion-v0.1.41/Nus-Companion-mac-arm64.dmg`,
+    mac: `${REL}/download/companion-v0.1.43/Nus-Companion-mac-arm64.dmg`,
   };
 
   // "It did not install", then one question: what did you see. Each answer shows its fix right away.
@@ -116,7 +116,7 @@
             <p>You do this once per version. Intel Macs are not supported yet.</p>
           </div>
         </details>
-        <div class="small">Version 0.1.41 beta. About 580 MB.</div>
+        <div class="small">Version 0.1.43 beta. About 580 MB.</div>
       </div>`;
   }
   const SCENES = [["Say it", "Ctrl+Alt", 5.6], ["Hands", "Asks first", 6.4], ["Point", "Ctrl+Shift+T", 5.4], ["Folders", "Your notes", 6.2], ["Island", "Bar up top", 10.4]];

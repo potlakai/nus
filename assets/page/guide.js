@@ -26,7 +26,7 @@
     ],
     // The Mac beta (2026-11-16): the same app, with the first-open steps macOS adds and the Mac keys.
     mac: [
-      { t: "Download and drag it in", d: "Get the NŪS Companion 0.1.41 beta for Apple Silicon Macs (M1 or newer). Open the downloaded file and drag <b>Nus Companion</b> into <b>Applications</b>.", scene: "macdrag", dur: 6 },
+      { t: "Download and drag it in", d: "Get the NŪS Companion 0.1.43 beta for Apple Silicon Macs (M1 or newer). Open the downloaded file and drag <b>Nus Companion</b> into <b>Applications</b>.", scene: "macdrag", dur: 6 },
       { t: "Click Open Anyway, once", d: "Open it from Applications. macOS will not open it the first time, because NŪS is not signed with Apple yet. Click <b>Done</b>, then open <b>System Settings</b>, <b>Privacy &amp; Security</b>, scroll down and click <b>Open Anyway</b>. Confirm with your password or Touch ID.", scene: "macgate", dur: 9 },
       { t: "Sign in, no key needed", d: "The Companion opens with <b>Sign in with publik</b>. Sign in and answers work with no key, and your first 100 or so asks are free. Rather use your own Gemini, Nvidia or Anthropic key? Pick <b>Use my own key</b>.", scene: "keys", dur: 7 },
       { t: "Hold to talk", d: `Hold ${K("Control", "Option", "Space")}, ask, and let go. The first time, macOS asks to use the microphone: click <b>Allow</b>. Or click the Knot and type.`, scene: "macvoice", dur: 7.5 },
