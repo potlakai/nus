@@ -10,7 +10,7 @@
   const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
   const REL = "https://github.com/potlakai/nus-desktop/releases";
   const L = {
-    companion: `${REL}/download/companion-v0.1.42/Nus-Companion-Setup.exe`,
+    companion: `${REL}/download/companion-v0.1.43/Nus-Companion-Setup.exe`,
     mac: `${REL}/download/companion-v0.1.41/Nus-Companion-mac-arm64.dmg`,
   };
 
@@ -41,7 +41,7 @@
               </ul>
       <div class="bottom">
         <div class="chips"><span class="chip hi">Free</span><span class="chip">Windows 10 and 11</span><span class="chip">No AI key needed</span></div>
-        <div class="acts"><a class="btn solid" href="${L.companion}" data-didit-dl>Download for Windows</a><a class="link" href="#setup" data-guide="companion">Setup guide</a></div>
+        <div class="acts"><a class="btn solid" href="${L.companion}" data-didit-dl>Download for Windows</a><a class="link" href="#setup" data-guide="companion">Setup guide</a><a class="link" href="#ai-setup" data-ai-setup="win">Set up with AI</a></div>
         <p class="heads-up"><b>Heads up:</b> the first time, Windows says it protected your PC, because Nūs is new and not signed yet. Click <b>More info</b>, then <b>Run anyway</b>.</p>
         <p class="signin-note">Then sign in with publik: about 100 asks for free, no card. <b>You do not need to buy publik's plan.</b></p>
         <details class="didit" data-didit>
@@ -54,7 +54,7 @@
             </ol>
             <p class="didit-h">Still stuck?</p>
             <ul class="didit-fixes">
-              <li><b>Right file?</b> It is <b>Nus-Companion-Setup.exe</b>, about 200 MB. Not the Portable file, and not the .yml or .blockmap files.</li>
+              <li><b>Right file?</b> It is <b>Nus-Companion-Setup.exe</b>, about 530 MB. Not the Portable file, and not the .yml or .blockmap files.</li>
               <li><b>No Run anyway button?</b> Smart App Control or S mode blocks apps that are not signed yet. Turning those off is a big change to Windows, so we don’t ask you to.</li>
               <li><b>Antivirus took it?</b> Restore it from your antivirus quarantine, or allow it, then run it again.</li>
               <li><b>Nothing happened?</b> It installs in a few seconds without asking anything. Look for <b>Nus Companion</b> in the Start menu.</li>
@@ -71,7 +71,7 @@
             <p class="didit-note" aria-live="polite" hidden></p>
           </div>
         </details>
-        <div class="small">Version 0.1.42${isMac ? ". This is the Windows download." : ""}</div>
+        <div class="small">Version 0.1.43${isMac ? ". This is the Windows download." : ""}</div>
       </div>`;
   }
   /* The Mac card. Since 2026-11-16 the Companion runs on Apple Silicon Macs as a beta: the download
@@ -90,7 +90,7 @@
       </ul>
       <div class="bottom">
         <div class="chips"><span class="chip hi">${APPLE}Mac</span><span class="chip">Beta</span><span class="chip">Apple Silicon</span></div>
-        <div class="acts"><a class="btn solid" href="${L.mac}" data-mac-dl data-goatcounter-click="download-mac-companion">Download for Mac</a><a class="link" href="#setup" data-guide="mac">Setup guide</a></div>
+        <div class="acts"><a class="btn solid" href="${L.mac}" data-mac-dl data-goatcounter-click="download-mac-companion">Download for Mac</a><a class="link" href="#setup" data-guide="mac">Setup guide</a><a class="link" href="#ai-setup" data-ai-setup="mac">Set up with AI</a></div>
         <p class="heads-up"><b>Heads up:</b> the first time, macOS will not open it, because Nūs is new and not signed with Apple yet. Click <b>Done</b>, then open <b>System Settings</b>, <b>Privacy &amp; Security</b>, and click <b>Open Anyway</b>.</p>
         <p class="signin-note">Then sign in with publik: about 100 asks for free, no card. <b>You do not need to buy publik's plan.</b></p>
         <details class="didit" data-mac-steps>

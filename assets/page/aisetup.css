@@ -1,0 +1,47 @@
+/* Setup with AI (2026-12-10): one ready-made prompt per platform, copied into any AI assistant.
+   Scoped under .aisetup. Built from the FAQ's parts, so it reads as the same site. */
+.aisetup { --line:var(--c-haze-14); --line2:var(--c-haze-26); --sys:var(--font-system); position:relative }
+.aisetup em { color:var(--brass); font-style:italic } .aisetup .serif { font-family:var(--font-display); font-weight:400 }
+.aisetup .sec { position:relative; max-width:900px; margin:0 auto; padding:10vh 40px 6vh }
+.aisetup .head { text-align:center } .aisetup .head .mono { color:var(--cobalt); margin-bottom:16px }
+.aisetup .head h2 { font-size:clamp(38px,4.6vw,62px); line-height:1.04 } .aisetup .head h2 em { white-space:nowrap }
+.aisetup .head p { margin:16px auto 0; max-width:580px; color:var(--mist); font-size:16px; line-height:1.6 }
+.js .aisetup .reveal { opacity:0; transform:translateY(26px); transition:opacity 1s cubic-bezier(.2,.8,.2,1), transform 1s cubic-bezier(.2,.8,.2,1) } .js .aisetup .reveal.in { opacity:1; transform:none }
+
+.aisetup .box { margin:36px auto 0; padding:26px 28px 24px; border-radius:22px; border:1px solid var(--c-f2efe6-18);
+  background:linear-gradient(150deg, var(--c-12141f-96), var(--c-080a12-94)); box-shadow:0 18px 42px var(--c-black-50), inset 0 1px 0 var(--c-white-7) }
+.aisetup .top { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px 18px }
+.aisetup .os { display:inline-flex; padding:4px; gap:4px; border-radius:999px; border:1px solid var(--line); background:var(--c-cream-3) }
+.aisetup .os button { font:600 14px var(--font-body); color:var(--mist); background:none; border:0; border-radius:999px; padding:9px 18px; cursor:pointer; transition:color .2s, background .25s }
+.aisetup .os button[aria-selected="true"] { color:var(--c-night); background:var(--cream) }
+.aisetup .os button:not([aria-selected="true"]):hover { color:var(--cream) }
+.aisetup .seen { color:var(--mist); font-size:13.5px }
+
+.aisetup ol.how { list-style:none; margin:22px 0 0; padding:0; display:grid; grid-template-columns:repeat(3,1fr); gap:12px; counter-reset:how }
+.aisetup ol.how li { counter-increment:how; padding:14px 16px 15px; border-radius:14px; border:1px solid var(--line); background:var(--c-cream-2); color:var(--mist); font-size:14.5px; line-height:1.5 }
+.aisetup ol.how li::before { content:counter(how); display:inline-grid; place-items:center; width:22px; height:22px; margin-right:8px; border-radius:50%; border:1px solid var(--line2); color:var(--cream); font:600 12px var(--font-body); vertical-align:1px }
+.aisetup ol.how b { color:var(--cream); font-weight:600 }
+
+.aisetup .acts { display:flex; flex-wrap:wrap; align-items:center; gap:10px 14px; margin-top:22px }
+.aisetup .copy { display:inline-flex; align-items:center; gap:8px; white-space:nowrap; border-radius:999px; padding:13px 22px; font:600 15px var(--font-body); border:0; cursor:pointer;
+  background:var(--cream); color:var(--c-night); transition:transform .25s cubic-bezier(.2,.8,.2,1), background .25s }
+.aisetup .copy:hover { background:var(--c-white) } .aisetup .copy:active { transform:scale(.97) }
+.aisetup .copy[disabled] { opacity:.55; cursor:progress }
+.aisetup .copy.done { background:var(--c-thread); color:var(--c-night) }
+.aisetup .copy svg { width:16px; height:16px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round }
+.aisetup .ghost { font:500 14px var(--font-body); color:var(--mist); background:none; border:0; padding:0 0 1px; cursor:pointer; border-bottom:1px solid var(--line2); text-decoration:none }
+.aisetup .ghost:hover { color:var(--cream) }
+.aisetup .copy:focus-visible, .aisetup .ghost:focus-visible, .aisetup .os button:focus-visible, .aisetup textarea:focus-visible { outline:2px solid var(--brass); outline-offset:3px }
+.aisetup .status { min-height:22px; margin-top:12px; color:var(--cream); font-size:14.5px }
+.aisetup .status.err { color:var(--mist) } .aisetup .status a { color:var(--cream) }
+
+.aisetup .files { margin-top:6px; color:var(--mist); font-size:14px; line-height:1.55 } .aisetup .files b { color:var(--cream); font-weight:600 }
+.aisetup textarea { display:block; width:100%; height:300px; margin-top:16px; padding:14px 16px; resize:vertical; border-radius:14px; border:1px solid var(--line);
+  background:var(--c-black-35); color:var(--cream); font:12.5px/1.55 var(--font-mono); white-space:pre-wrap }
+.aisetup textarea[hidden] { display:none }
+.aisetup .fine { margin:16px auto 0; max-width:720px; text-align:center; color:var(--mist); font-size:13px; line-height:1.55 }
+.aisetup .fine a { color:var(--mist) } .aisetup .fine a:hover { color:var(--cream) }
+
+@media (max-width:760px) { .aisetup .sec { padding:8vh 20px 5vh } .aisetup .box { padding:20px 18px } .aisetup ol.how { grid-template-columns:1fr } }
+@media (max-width:480px) { .aisetup .head h2 { font-size:32px } .aisetup .head h2 em { white-space:normal } }
+@media (prefers-reduced-motion: reduce) { .js .aisetup .reveal { opacity:1; transform:none; transition:none } .aisetup .copy { transition:none } }

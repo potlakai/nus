@@ -34,7 +34,7 @@
   }
   function mount(host) {
     host.innerHTML = `<div class="sec">
-      <div class="head reveal"><div class="mono">Now and next</div><h2 class="serif">What it does <em>today.</em></h2><p>The left ships today. The right is where it’s heading.<a class="newpill" href="new/" data-goatcounter-click="whatsnew-0140-now"><span class="nb">New</span>See what’s new in 0.1.42<span class="ar" aria-hidden="true">→</span></a></p></div>
+      <div class="head reveal"><div class="mono">Now and next</div><h2 class="serif">What it does <em>today.</em></h2><p>The left ships today. The right is where it’s heading.<a class="newpill" href="new/" data-goatcounter-click="whatsnew-0140-now"><span class="nb">New</span>See what’s new in 0.1.43<span class="ar" aria-hidden="true">→</span></a></p></div>
       <div class="ledger reveal">
         <div class="col l"><div class="colhead ch-now"><b>Now</b><span class="dot"></span></div>
           ${NOW.map((x) => `<div class="item" tabindex="0"><i class="pin"></i><b>${x.t}</b><span class="d">${x.d}</span></div>`).join("")}</div>
