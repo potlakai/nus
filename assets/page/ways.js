@@ -20,7 +20,7 @@
     ["blocked", "Blocked, no Run anyway", "That is Smart App Control or S mode. They block apps that are not signed yet. Telling Pranav helps him see how often it happens."],
     ["antivirus", "My antivirus took it", "Restore it from your antivirus quarantine, or allow it, then run it again."],
     ["error", "An error message", "Type what it said below, so Pranav can fix it."],
-    ["nothing", "Nothing happened", "Look for <b>Nus Companion</b> in the Start menu. Not there? Download it again, the file may have stopped partway."],
+    ["nothing", "Nothing happened", "Look for <b>Nus Companion</b> in the Start menu or on the desktop. Not there? Download it again, the file may have stopped partway."],
     ["other", "Something else", "Type what you saw below."],
   ];
 
@@ -54,11 +54,14 @@
             </ol>
             <p class="didit-h">Still stuck?</p>
             <ul class="didit-fixes">
-              <li><b>Right file?</b> It is <b>Nus-Companion-Setup.exe</b>, about 530 MB. Not the Portable file, and not the .yml or .blockmap files.</li>
+              <li><b>Browser says it isn’t commonly downloaded?</b> Nūs is new, so choose to keep it. In Edge: <b>…</b> next to the download, <b>Keep</b>, <b>Show more</b>, <b>Keep anyway</b>.</li>
+              <li><b>Right file?</b> It is <b>Nus-Companion-Setup.exe</b>, about 500 MB. Not the Portable file (same size, so check the name), not the .yml or .blockmap files, and not Nus-Setup.exe, an older app.</li>
               <li><b>No Run anyway button?</b> Smart App Control or S mode blocks apps that are not signed yet. Turning those off is a big change to Windows, so we don’t ask you to.</li>
-              <li><b>Antivirus took it?</b> Restore it from your antivirus quarantine, or allow it, then run it again.</li>
-              <li><b>Nothing happened?</b> It installs in a few seconds without asking anything. Look for <b>Nus Companion</b> in the Start menu.</li>
-              <li>It needs Windows 10 or 11, 64-bit.</li>
+              <li><b>Antivirus took it?</b> Some antivirus apps flag new apps that are not signed yet. If you downloaded it here, restore it from your antivirus quarantine, or allow that one file, then run it again.</li>
+              <li><b>Nothing happened?</b> It installs without asking anything, for you only, and starts by itself. Look for <b>Nus Companion</b> in the Start menu or on the desktop.</li>
+              <li><b>Signed in, now stuck?</b> publik’s plans page can be skipped. Back in the Nūs window, click <b>Connect your plan</b>: it is free and starts Nūs.</li>
+              <li>It needs Windows 10 or 11, 64-bit, and about 1.5 GB of free space.</li>
+              <li>Want a hand? <a href="#ai-setup" data-ai-setup="win">Let an AI assistant walk you through it</a>.</li>
             </ul>
             <button type="button" class="didit-no" data-goatcounter-click="companion-did-not-install">It did not install</button>
             <div class="didit-ask" hidden>
